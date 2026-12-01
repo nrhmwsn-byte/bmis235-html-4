@@ -120,8 +120,8 @@ hr {
     text-align: center;
     background-color: #FFDC7A;
     border-radius: 12px;
-    padding: 30px 20px;
+    padding: 20px 15px;
     margin: 30px auto;
-    max-width: 900px;
+    max-width: 1000px;
 }
-.blk-contact a { color: #FFCE1C; font-weight: bold; }   /* your brand color */
+.blk-contact a { color: #FFC300; font-weight: bold; }   /* your brand color */
