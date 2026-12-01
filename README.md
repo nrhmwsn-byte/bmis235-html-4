@@ -1,15 +1,11 @@
-# BMIS 235 · HTML-3 · Links + CSS: Your Own Site
+# HTML-4: YOUR SITE NAME
+**By:** Norah Meeuwsen (nmeeuwsen)
+**Live site:** YOUR LIVE LINK
 
-**Name:** Norah Meeuwsen
-**GU username:** nmeeuwsen
+## My path
+Path 1 · By hand, and why I picked it.
 
-My live page: https://nrhmwsn-byte.github.io/bmis235-html-3/
-
-Instructions: https://gu-27.github.io/html-module/html-3.html
-
-## What's in this folder
-
-- `index.html` — your home page (keep this name)
-- `breakfast.html`, `lunch.html`, `dinner.html` — rename these to your own page names
-- `styles.css` — your brand: one file that styles every page linked to it
-- `img/` — your menu images (replace these with the ones you make in Excel)
+## By hand vs by AI
+**I made:** (pages, menu, styles, the blocks you adapted…)
+**AI made:** nothing
+**I checked it by:** (how you tested that every page and link works)
