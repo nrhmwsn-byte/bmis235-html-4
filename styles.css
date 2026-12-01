@@ -1,0 +1,73 @@
+/* =====================================================================
+   styles.css  ·  YOUR BRAND
+   ---------------------------------------------------------------------
+   This one file is your brand guide. Every page that links to it gets
+   the same font, the same colors and the same spacing.
+   Change a color here once, and every page changes.
+
+   Use the same font and colors you picked for your Excel menu images,
+   so the menu and the pages look like one brand.
+   ===================================================================== */
+
+body {
+    font-family: "HGMaruGothicMPRO", "HG丸ゴシックM-PRO", sans-serif;
+    background-color: #ffe9a1;
+    color: #f14c8f;
+    margin: 0;
+    padding: 0 20px 40px 20px;
+}
+
+/* the menu at the top of every page */
+nav {
+    border-radius: 25px;
+    background-color: #fb97ae;
+    padding: 20px;
+    text-align: center;
+}
+
+/* every image inside the menu is forced to the same height.
+   If your images still look different sizes, their WIDTHS are
+   different: go back to Excel and make every cell the same size. */
+nav img {
+    height: 50px;
+    margin: 4px;
+    vertical-align: middle;
+}
+
+/* no underline or border around the image links */
+nav a {
+    text-decoration: none;
+}
+
+h1 {
+    color: #f14c8f;
+    text-align: center;
+    font-size: 40px;
+}
+h2 {
+    color: #f14c8f;
+    text-align: center;
+    font-size: 28px;
+}
+p {
+    max-width: 600px;
+    margin: 20px auto;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+footer {
+    text-align: center;
+    font-size: 14px;
+    color: #fb97ae;
+    margin-top: 40px;
+}
+
+hr {
+  border: none;
+  height: 3px;
+  background-color: #f14c8f;
+  width: 60%;
+  margin: 30px auto;
+  border-radius: 2px;
+}

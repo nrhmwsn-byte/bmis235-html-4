@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<!--
+  Author: Norah Meeuwsen
+  GU username: nmeeuwsen
+  Course: BMIS 235 - HTML-3
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="Norah" content="Norah">
+<title>Home</title>
+
+<!-- this one line connects the page to the stylesheet -->
+<link rel="stylesheet" href="styles.css">
+</head>
+  <style>
+    #div1 {
+  border-radius: 25px;
+  background-color: #FFD243;
+  padding: 75px; 
+  width: 500px;
+  height: 350px;  
+  margin: 0 auto;
+}
+
+  </style>
+<body>
+
+<!-- ===== MENU ============================================================
+     The menu is four links. Each link wraps an image instead of words.
+     Build it once on this page, check that every link works,
+     then copy the whole <nav> block and paste it over the menu on the
+     other three pages, so every page has the exact same menu.
+     ===================================================================== -->
+<nav>
+    <a href="index.html"><img src="img/home.png" alt="Home"></a>
+    <a href="breakfast.html"><img src="img/breakfast.png" alt="Breakfast"></a>
+    <a href="lunch.html"><img src="img/lunch.png" alt="Lunch"></a>
+    <a href="dinner.html"><img src="img/dinner.png" alt="Dinner"></a>
+</nav>
+
+<h1>Home</h1>
+<div id="div1">
+  
+<p>Do you ever have days where you just cant think of what to eat?</p>
+<p>Well, I do. All the time. This website has a list of some of my favorite meals depending on the time of day. Now when I don’t know what to eat I can just browse here and then just click the link and be taken to a recipe page to help your food dreams come true.</p>
+<p> Breakfast, Lunch, or Dinner, all your food wants are covered. Just click the type of meal you want at the top of the page and let your hunger be made full.</p>
+
+</div>
+  
+<!-- ===== SHOWCASE ======================================================
+     This box is empty on purpose. In Part 7 you paste an interactive
+     graphic BETWEEN the opening <div> and the closing </div> below.
+     ===================================================================== -->
+<div class="showcase">
+<!-- HTML: three cards. Each has a front (the meal) and a back (the dish). -->
+<div class="cards">
+  <button type="button" class="card" aria-pressed="false" aria-label="Breakfast card, click to flip">
+    <span class="card-inner">
+      <span class="card-face card-front">
+        <span class="card-emoji">🍳</span>
+        <span class="card-text">Breakfast</span>
+      </span>
+      <span class="card-face card-back">
+        <span class="card-text">Shakshuka</span>
+      </span>
+    </span>
+  </button>
+
+  <button type="button" class="card" aria-pressed="false" aria-label="Lunch card, click to flip">
+    <span class="card-inner">
+      <span class="card-face card-front">
+        <span class="card-emoji">🥪</span>
+        <span class="card-text">Lunch</span>
+      </span>
+      <span class="card-face card-back">
+        <span class="card-text">Caprese Sandwich</span>
+      </span>
+    </span>
+  </button>
+
+  <button type="button" class="card" aria-pressed="false" aria-label="Dinner card, click to flip">
+    <span class="card-inner">
+      <span class="card-face card-front">
+        <span class="card-emoji">🍲</span>
+        <span class="card-text">Dinner</span>
+      </span>
+      <span class="card-face card-back">
+        <span class="card-text">Chicken and Dumplings</span>
+      </span>
+    </span>
+  </button>
+</div>
+
+<!-- CSS: styles the cards and the flip animation. Every rule starts with .showcase. -->
+<style>
+  .showcase .cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 10px;
+    box-sizing: border-box;
+  }
+
+  .showcase .card {
+    perspective: 800px;
+    height: 220px;
+    padding: 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-family: "HGMaruGothicMPRO", "HG丸ゴシックM-PRO", sans-serif;
+  }
+
+  .showcase .card-inner {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s ease;
+    transform-style: preserve-3d;
+  }
+
+  .showcase .card.flipped .card-inner {
+    transform: rotateY(180deg);
+  }
+
+  .showcase .card-face {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-sizing: border-box;
+    padding: 8px;
+    border-radius: 18px;
+    border: 3px solid #f14c8f;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    text-align: center;
+  }
+
+  .showcase .card-front {
+    background-color: #f14c8f;
+    color: #ffe9a1;
+  }
+
+  .showcase .card-back {
+    background-color: #ffe9a1;
+    color: #f14c8f;
+    transform: rotateY(180deg);
+  }
+
+  .showcase .card-emoji {
+    font-size: clamp(1.8rem, 8vw, 3rem);
+  }
+
+  .showcase .card-text {
+    font-size: clamp(0.85rem, 3.6vw, 1.3rem);
+    font-weight: bold;
+    line-height: 1.2;
+  }
+
+  .showcase .card:hover .card-face,
+  .showcase .card:focus-visible .card-face {
+    box-shadow: 0 0 15px 4px rgba(241, 76, 143, 0.6);
+  }
+
+  .showcase .card:focus-visible {
+    outline: none;
+  }
+</style>
+
+<!-- JavaScript: flips a card when clicked (or when Enter/Space is pressed on it). -->
+<script>
+  (function () {
+    var cards = document.querySelectorAll(".showcase .card");
+    cards.forEach(function (card) {
+      card.addEventListener("click", function () {
+        var isFlipped = card.classList.toggle("flipped");
+        card.setAttribute("aria-pressed", isFlipped ? "true" : "false");
+      });
+    });
+  })();
+</script></div>
+
+<!-- Footer: fill in your name -->
+<footer>Built by Norah Meeuwsen &middot; BMIS 235</footer>
+
+</body>
+</html>
