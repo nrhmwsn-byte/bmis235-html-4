@@ -1,6 +1,6 @@
 # HTML-4: YOUR SITE NAME
 **By:** Norah Meeuwsen (nmeeuwsen)
-**Live site:** https://nrhmwsn-byte.github.io/html-4/index.html
+**Live site:** https://nrhmwsn-byte.github.io/bmis235-html-4/
 
 ## My path
 Path 1 · By hand, I picked this version because I wanted to know how to make all the changes to my html so that in the future I can possibly make my own website. 
